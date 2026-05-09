@@ -1,0 +1,27 @@
+telegram:
+  bot_token: "YOUR_TELEGRAM_BOT_TOKEN"
+  chat_ids:
+    - "YOUR_GROUP_CHAT_ID"
+
+news:
+  keywords:
+    - "stock"
+    - "market"
+    - "shares"
+    - "trading"
+    - "nasdaq"
+    - "nyse"
+    - "sensex"
+    - "nifty"
+    - "economy"
+    - "fed"
+    - "inflation"
+  language: "en"
+  country: "us"
+
+scheduler:
+  update_interval_minutes: 60
+  send_interval_minutes: 180
+  active_hours:
+    start: 8
+    end: 22

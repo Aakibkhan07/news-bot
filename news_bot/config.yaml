@@ -1,0 +1,28 @@
+telegram:
+  bot_token: "8699413714:AAEdB7MIiqUKSLNVsBSp1MXB4ze3hIRYJXE"
+  chat_ids:
+    - "6193039051"  # Your group chat ID
+
+news:
+  api_key: "a0da593400a6006a82933269fc7d596d83102e740052241f260c6e7d93cf70c4"
+  keywords:
+    - "stock"
+    - "market"
+    - "shares"
+    - "trading"
+    - "nasdaq"
+    - "nyse"
+    - "sensex"
+    - "nifty"
+    - "economy"
+    - "fed"
+    - "inflation"
+  language: "hindi"
+  country: "in"
+
+scheduler:
+  update_interval_minutes: 60  # Check for news every hour
+  send_interval_minutes: 180  # Send updates every 3 hours to group
+  active_hours:
+    start: 8   # 8 AM
+    end: 22    # 10 PM
